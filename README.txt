@@ -6,8 +6,8 @@ DRIFT ONLINE - UPDATED
 4. Open: http://localhost:3000
 
 For deployment, upload the whole project folder while preserving:
-- public/index.html
-- public/cars.png
+- index.html
+- cars.png
 - server.js
 - package.json
 
