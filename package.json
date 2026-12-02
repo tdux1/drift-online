@@ -1,8 +1,17 @@
 {
-  "name": "drift-online",
-  "version": "1.0.0",
+  "name": "greenfield-global",
+  "version": "4.1.0",
+  "private": true,
+  "description": "Greenfield Global World \u2014 shared multiplayer grassland",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "ws": "^8.18.0" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "gameVersion": "4.1"
 }
